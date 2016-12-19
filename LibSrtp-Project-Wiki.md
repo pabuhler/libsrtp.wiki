@@ -2,7 +2,7 @@
 This wiki aims at documenting and defining the development process and status of the LibSrtp Project, it is not a documentation of the API or behavior of the LibSrtp library.
 
 ## Status
-The current released version of libsrtp is 2.0.0, the next planned release is 2.1.0, see the 2.1.0 release page for more info.
+The current released version of libsrtp is 2.0.0, the next planned release is 2.1.0, see the [2.1 release page](Release-2.1) for more info.
 The 1.5 version of libsrtp is effectively frozen with only major security fixes or bugs going in to the 1_5_x_throttle. The expectation is for users of libsrtp to move to the most recent 2.x release.    
 
 ## Development
@@ -14,7 +14,7 @@ There is only one active branch/version and that is the master branch. Code comm
  
 ## Current Releases
 * For details regarding what is included in each release see the CHANGES file in the libsrtp repo.
-* The next planned release will be 2.1, for details on this release including schedule and content see the 2.1 release page.
+* The next planned release will be 2.1, for details on this release including schedule and content see the 2.1 release page](Release-2.1).
 
 ### Version 2.0
 * current release is 2.0.0
