@@ -17,7 +17,7 @@ There is only one active branch/version and that is the master branch. Code comm
  
 ## Current Releases
 * For details regarding what is included in each release see the CHANGES file in the libsrtp repo.
-* The next planned release will be 2.1, for details on this release including schedule and content see the 2.1 release page](Release-2.1.md).
+* The next planned release will be 2.1, for details on this release including schedule and content see the [2.1 release page](Release-2.1).
 
 ### Version 2.0
 * current release is 2.0.0
