@@ -1,14 +1,20 @@
-#Welcome to the libsrtp wiki!
-
+#Welcome to the LibSrtp Project Wiki!
+This wiki aims at documenting and defining the development process and status of the LibSrtp Project, it is not a documentation of the API or behavior of the LibSrtp library.
+ 
 ##Releases
 The next planned release will be 2.1
 next release is 2.1
 
 ##Development
+This provides a brief overview of the development process for the LibSrtp Project.
+Submitting code
+Merging code
+Release process
 
 ## Branches
 The Following branches are "actively" maintained by libsrtp project.
 ### master
+Master branch for all development and security/bug fixes.
 ### 2_0_0_ekt_dev
 Development of EKT support based of version 2.0 This is on going work and will be merged in to master when complete.
 ### 2_0_x_throttle
