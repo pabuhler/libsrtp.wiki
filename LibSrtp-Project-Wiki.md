@@ -5,9 +5,9 @@ This wiki aims at documenting and defining the development process and status of
 *For details regarding what is included in each release see the CHANGES file in the libsrtp repo.
 *The next planned release will be 2.1, for details on this release including schedule and content see the 2.1 release page.
 
-## Version 2.0
-* current release is 2.0.0 
-## Version 1.5
+### Version 2.0
+* current release is 2.0.0
+### Version 1.5
 * current release is 1.5.5
 
 ##Development
