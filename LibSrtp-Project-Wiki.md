@@ -8,13 +8,16 @@ The 1.5 version of libsrtp is effectively frozen with only major security fixes 
 ## Development
 This provides a brief overview of the development process for the LibSrtp Project.
 There is only one active branch/version and that is the master branch. Code committed to the master branch will be used in the next major/minor release, at which point the focus of the will shift to the next release.
-### Submitting code
-### Merging code
-### Release process
+### Submitting Code
+...
+### Merging Code
+...
+### Release Process
+...
  
 ## Current Releases
 * For details regarding what is included in each release see the CHANGES file in the libsrtp repo.
-* The next planned release will be 2.1, for details on this release including schedule and content see the 2.1 release page](Release-2.1).
+* The next planned release will be 2.1, for details on this release including schedule and content see the 2.1 release page](Release-2.1.md).
 
 ### Version 2.0
 * current release is 2.0.0
